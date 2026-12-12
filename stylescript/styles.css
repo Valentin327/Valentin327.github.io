@@ -333,6 +333,47 @@ a:focus-visible {
   color: var(--muted);
 }
 
+.contact-section {
+  padding-top: 72px;
+}
+
+.contact-links {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.contact-card {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 5px;
+  padding: 20px 22px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface);
+  color: var(--ink);
+  text-decoration: none;
+  transition: border-color 160ms ease, transform 160ms ease;
+}
+
+.contact-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--blue);
+  color: var(--ink);
+}
+
+.contact-label {
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.contact-card strong {
+  overflow-wrap: anywhere;
+}
+
 .profile-grid {
   display: grid;
   grid-template-columns: 1.1fr 0.9fr;
@@ -562,6 +603,15 @@ a:focus-visible {
   color: var(--muted);
 }
 
+.resume-contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px 20px;
+  margin-top: 12px;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
 .resume-hero .button {
   flex-shrink: 0;
 }
@@ -747,6 +797,10 @@ a:focus-visible {
     grid-template-columns: 1fr;
   }
 
+  .contact-links {
+    grid-template-columns: 1fr;
+  }
+
   .skill-card {
     min-height: auto;
   }
@@ -869,6 +923,12 @@ a:focus-visible {
   .resume-summary {
     margin-top: 7px;
     font-size: 9.5pt;
+  }
+
+  .resume-contact {
+    gap: 4px 14px;
+    margin-top: 7px;
+    font-size: 8.5pt;
   }
 
   .eyebrow {
