@@ -137,10 +137,34 @@ a:focus-visible {
   color: white;
 }
 
-.hero-content {
+.hero-layout {
   position: relative;
   z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(220px, 300px);
+  align-items: center;
+  gap: clamp(32px, 7vw, 88px);
+}
+
+.hero-content {
+  min-width: 0;
   padding-block: 104px 88px;
+}
+
+.hero-photo-frame {
+  width: 100%;
+  margin: 0;
+  overflow: hidden;
+  border: 5px solid rgba(255, 255, 255, 0.92);
+  border-radius: 16px;
+  background: white;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.22);
+}
+
+.hero-photo {
+  display: block;
+  width: 100%;
+  height: auto;
 }
 
 .eyebrow {
@@ -688,6 +712,17 @@ a:focus-visible {
 
   .hero-content {
     padding-block: 76px 62px;
+  }
+
+  .hero-layout {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .hero-photo-frame {
+    width: min(72%, 250px);
+    justify-self: center;
+    margin-bottom: 36px;
   }
 
   .hero-intro {
